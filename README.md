@@ -204,4 +204,4 @@ npm run build:zip
 | GET | /db-check | DB 연결 확인 | X |
 | GET | /server-info | 서버 정보 | X |
 
-![alt text](aws_architecture.drawio-1.png)
+![alt text](aws_architecture.drawio.png)
