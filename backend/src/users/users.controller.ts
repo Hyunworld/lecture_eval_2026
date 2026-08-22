@@ -31,4 +31,9 @@ export class UsersController {
   getMyPosts(@CurrentUser() user: User) {
     return this.postsService.findByAuthor(user.id);
   }
+
+  @Get('myname')
+  getMyName() {
+    return {name:'이상현'};
+  }
 }
